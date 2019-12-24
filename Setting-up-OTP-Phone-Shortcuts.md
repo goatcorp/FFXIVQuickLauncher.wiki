@@ -1,9 +1,24 @@
 # How to set up phone OTP shortcuts
 ( [日本語版READMEはこちら](How-to-set-up-phone-shortcuts-jp) )
 
-On the OTP input screen, it's possible to log in automatically by accessing the URL below with the IP of your computer and the OTP you want to use with your account
-`http://[Your PC Address]:4646/ffxivlauncher/[one-time password]`
+On the OTP input screen, it's possible to log in automatically by accessing the URL below with the IP of your computer and the OTP you want to use with your account:
+```
+http://[Your PC Address]:4646/ffxivlauncher/[one-time password]
+```
 
+You can usually find your computer's address through ``cmd.exe`` entering the command `ipconfig`.
+
+```
+Ethernet adapter Gigabit Ethernet:
+
+   Connection-specific DNS Suffix  . :
+   Link-local IPv6 Address . . . . . : 5ea9:b5a8:77aa:e9a:56e0:1057:8245:a4db
+   IPv4 Address. . . . . . . . . . . : 10.0.0.39 <----- We want this
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Default Gateway . . . . . . . . . : 10.0.0.1
+```
+
+Copy the `IPv4 Address` to the OTP macro
 ## Initial settings
 When launching your game with OTP, make sure to allow XIVLauncher to communicate past your Windows firewall.
 
@@ -51,3 +66,6 @@ When launching your game with OTP, make sure to allow XIVLauncher to communicate
 7. Go back to the main screen, tap Macros, hold the "FFXIV OTP" macro and select "Create home screen shortcut"
 
 #### How to use
+1. Start XIVLauncher on your PC and start the login process, either by clicking login or by autologin.
+2. Tap the home screen shortcut you made for the macro
+3. Wait for "Square Enix Software Token" app to automatically open and for the macro to be sent
