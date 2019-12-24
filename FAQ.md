@@ -13,3 +13,7 @@ Of course, this is your decision - however, I'm doing my best to stay transparen
 ### Q: I'm getting a 5003 lobby authentification error when logging in - how can I fix this?
 Please make sure the check box "Enable experimental UID cache" is *not* ticked in the Settings->About tab.
 <hr>
+
+### Q: Discord Rich Presence doesn't work after game update - why?
+XIVLauncher tries to read the game while it's running to find the location where the information is stored usually about your character (name, job, level, location, etc). When the game updates Square Enix usually mixes up where this location is. Therefore, it takes a bit of time to find where the new addresses are.
+<hr>
