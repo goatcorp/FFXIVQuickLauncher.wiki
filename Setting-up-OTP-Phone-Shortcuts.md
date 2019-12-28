@@ -57,6 +57,12 @@ When launching your game with OTP, make sure to allow XIVLauncher to communicate
  
 
 ### Android
+> WARNING!!!! THIS MACRO ONLY WORKS WITH ANDROID VERSIONS BEFORE 10
+>
+> THIS IS DUE TO A PERMISSION CHANGE WHERE APPS ARE NOT ALLOWED ACCESS TO THE CLIPBOARD
+>
+> THERE IS NO CURRENT WORKAROUND
+
 1. Install the [MacroDroid](https://play.google.com/store/apps/details?id=com.arlosoft.macrodroid) app
 2. Hide all notifications for MacroDroid in your Android system settings(optional, but recommended)
 3. Open MacroDroid, follow the initial setup
