@@ -26,11 +26,20 @@ When launching your game with OTP, make sure to allow XIVLauncher to communicate
 
 ## Phone settings
 ### iOS
-1. Install the [Shortcuts app](https://apps.apple.com/us/app/%E3%82%B7%E3%83%A7%E3%83%BC%E3%83%88%E3%82%AB%E3%83%83%E3%83%88/id915249334 "Shortcuts app") on an iOS device.   
-2. Open the [FFXIV Login shortcut](https://raw.githubusercontent.com/goaaats/FFXIVQuickLauncher/master/otp_shortcuts/FFXIV%20Login.shortcut "FFXIV Login shortcut") in Safari and tap "Open in shortcuts".  
-*If you open in Chrome or Firefox, you can not open in the shortcuts app.* 
 
-3. Review the Shortcut and Add it to your shortcut list.
+> This method has only been tested on iOS 13.1+, it may not work on earlier firmware versions.
+
+1. Install the [Shortcuts app](https://apps.apple.com/us/app/%E3%82%B7%E3%83%A7%E3%83%BC%E3%83%88%E3%82%AB%E3%83%83%E3%83%88/id915249334 "Shortcuts app") on an iOS device.
+
+2. Allow untrusted shortcuts in your Shortcuts settings in the Settings app.
+
+<img src="https://i.imgur.com/cySnPjr.png" width="280">
+<img src="https://i.imgur.com/xg6gig4.png" width="280">
+
+3. Open the [FFXIV Login shortcut](https://www.icloud.com/shortcuts/6b4a512582e24e2baeaa08e771c9b998 "FFXIV Login shortcut") in Safari and tap "Get Shortcut".  
+*If you open in Chrome or Firefox, you can not open in the Shortcuts app.* 
+
+4. Review the Shortcut and Add it to your shortcut list.
 
 <img src="https://raw.githubusercontent.com/goaaats/FFXIVQuickLauncher/master/images/ios_add_shortcut1.png" width="280">
 <img src="https://raw.githubusercontent.com/goaaats/FFXIVQuickLauncher/master/images/ios_add_shortcut2.png" width="280">
@@ -40,7 +49,11 @@ When launching your game with OTP, make sure to allow XIVLauncher to communicate
 <img src="https://raw.githubusercontent.com/goaaats/FFXIVQuickLauncher/master/images/ios_edit_shortcut1.png" width="280">  
 <img src="https://raw.githubusercontent.com/goaaats/FFXIVQuickLauncher/master/images/ios_edit_shortcut2.png" width="280">
 
-5. Tap "Done".  
+5. Add the Shortcut to your Share Sheet.
+
+<img src="https://i.imgur.com/2FkQBFw.png" width="280">
+
+6. Tap "Done".  
 
 #### How to Use
 1. Start XIVLauncher on your PC and start the login process, either by clicking login or by autologin.
@@ -49,12 +62,9 @@ When launching your game with OTP, make sure to allow XIVLauncher to communicate
 
 <img src="https://raw.githubusercontent.com/goaaats/FFXIVQuickLauncher/master/images/howtouse_image_ios1_en.png" width="280">
 
-4. Select "FFXIV Login" from "Shortcut application".
+4. Select "FFXIV Login".
 
-<img src="https://raw.githubusercontent.com/goaaats/FFXIVQuickLauncher/master/images/howtouse_image_ios2_en.png" width="280">
-
-<img src="https://raw.githubusercontent.com/goaaats/FFXIVQuickLauncher/master/images/howtouse_image_ios3_en.png" width="280">
- 
+<img src="https://i.imgur.com/RgGi9yS.jpg" width="280">
 
 ### Android
 > WARNING!!!! THIS MACRO ONLY WORKS WITH ANDROID VERSIONS BEFORE 10
