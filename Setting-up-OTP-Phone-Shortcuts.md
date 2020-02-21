@@ -66,7 +66,7 @@ When launching your game with OTP, make sure to allow XIVLauncher to communicate
 
 <img src="https://i.imgur.com/RgGi9yS.jpg" width="280">
 
-### Android
+### Android (Versions before 10)
 > WARNING!!!! THIS MACRO ONLY WORKS WITH ANDROID VERSIONS BEFORE 10
 >
 > THIS IS DUE TO A PERMISSION CHANGE WHERE APPS ARE NOT ALLOWED ACCESS TO THE CLIPBOARD
@@ -79,9 +79,8 @@ When launching your game with OTP, make sure to allow XIVLauncher to communicate
 6. Add the macro called "FFXIV OTP" by "goat" and replace the IP in the "HTTP GET" action with the IP of your computer
 7. Go back to the main screen, tap Macros, hold the "FFXIV OTP" macro and select "Create home screen shortcut"
 
-### Workaround for Android 10+
-Due to the changes to Android not providing access to the clipboard for background apps, you can make a slight modification to the Macro to open up MacroDroid before sending your OTP to the launcher (Thanks Catalysta
-#8888)
+### Android (Versions after 10)
+Due to the changes to Android not providing access to the clipboard for background apps, you can make a slight modification to the Macro to open up MacroDroid before sending your OTP to the launcher (Thanks Catalysta#8888!)
 
 Update the macro as such:
 
