@@ -1,1 +1,1 @@
-Welcome to the FFXIVQuickLauncher wiki!
+Welcome to the FFXIVQuickLauncher wiki! Please select a topic from the box on the left.
