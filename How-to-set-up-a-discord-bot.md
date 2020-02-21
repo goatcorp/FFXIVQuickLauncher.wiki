@@ -1,6 +1,8 @@
 ### Get a Discord Bot Token
 (Taken shamelessly from https://thomlom.dev/create-a-discord-bot-under-15-minutes/)
 
+If you already have a bot in a server, feel free to skip down to [Linking XIV Launcher and your bot](https://github.com/goaaats/FFXIVQuickLauncher/wiki/How-to-set-up-a-discord-bot#linking-xivlauncher-and-your-bot).
+
 1. Head over to [Discord's developer page](https://discordapp.com/developers/applications/) and click on **Create an application**.
 
 ![](https://i.imgur.com/dFoGggU.png)
@@ -63,3 +65,24 @@ Great. Now we're ready to add our bot to our server:
 
 ## Discord bot settings
 
+### Add chat channel
+
+![](https://i.imgur.com/c7tP9S9.png)
+
+1) The FFXIV chat channel you would like to monitor (Tells, Party Chat, FC, Linkshell 3, etc)
+
+2) Whether you want the bot to send this chat to a user or a server.
+
+3) If server is selected, the server ID. ([You can find out how to get this here](https://github.com/goaaats/FFXIVQuickLauncher/wiki/How-to-get-discord-ids))
+
+4) The channel ID or user ID that you wish to send to. ([You can find out how to get these here](https://github.com/goaaats/FFXIVQuickLauncher/wiki/How-to-get-discord-ids))
+
+### Set Duty Finder/Fate/Retainer Sale notification channel
+
+![](https://i.imgur.com/p4LsivK.png)
+
+1) Whether to send the notifications to a user or a server.
+
+2) If server is selected, the server ID. ([You can find out how to get this here](https://github.com/goaaats/FFXIVQuickLauncher/wiki/How-to-get-discord-ids))
+
+3) The channel ID or user ID that you wish to send to. ([You can find out how to get these here](https://github.com/goaaats/FFXIVQuickLauncher/wiki/How-to-get-discord-ids))
