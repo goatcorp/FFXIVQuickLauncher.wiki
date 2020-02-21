@@ -16,4 +16,7 @@ Please make sure the check box "Enable experimental UID cache" is *not* ticked i
 
 ### Q: Discord Rich Presence doesn't work after game update - why?
 XIVLauncher tries to read the game while it's running to find the location where the information is stored usually about your character (name, job, level, location, etc). When the game updates Square Enix usually mixes up where this location is. Therefore, it takes a bit of time to find where the new addresses are.
+
+### Q: Is there a place where I can find music to use with /xlbgmset?
+There's a list of music and their IDs [available here](https://docs.google.com/spreadsheets/d/14yjTMHYmuB1m5-aJO8CkMferRT9sNzgasYq02oJENWs/edit#gid=0), maintained by MagowDeath#1763.
 <hr>
