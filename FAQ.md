@@ -21,3 +21,6 @@ XIVLauncher tries to read the game while it's running to find the location where
 ### Q: Is there a place where I can find music to use with /xlbgmset?
 There's a list of music and their IDs [available here](https://docs.google.com/spreadsheets/d/14yjTMHYmuB1m5-aJO8CkMferRT9sNzgasYq02oJENWs/edit#gid=0), maintained by MagowDeath#1763.
 <hr>
+
+### Q: I'm getting a "MSVCP140.dll was not found" or "VCRUNTIME140.dll was not found" issue. Help!
+This means you don't have the proper Visual C++ runtime installed - [Try installing the Visual Studio 2015, 2017 and 2019 vc_redist.x86.exe from this page](https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads). If that does not work, [try installing this older version as well.](https://www.microsoft.com/en-us/download/details.aspx?id=5555).
