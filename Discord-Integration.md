@@ -1,10 +1,10 @@
 # Discord Integration
 
-* [Create Discord Bot](https://github.com/goaaats/FFXIVQuickLauncher/wiki/How-to-set-up-a-discord-bot#create-discord-bot)
+* [Create Discord Bot](https://github.com/goaaats/FFXIVQuickLauncher/wiki/Discord-Integration#create-discord-bot)
   * Create Discord bot token
   * Add bot to (private) server
-* [Linking XIVLauncher and Discord Bot](https://github.com/goaaats/FFXIVQuickLauncher/wiki/How-to-set-up-a-discord-bot#linking-xivlauncher-and-discord-bot)
-* [Settings](https://github.com/goaaats/FFXIVQuickLauncher/wiki/How-to-set-up-a-discord-bot#settings)
+* [Linking XIVLauncher and Discord Bot](https://github.com/goaaats/FFXIVQuickLauncher/wiki/Discord-Integration#linking-xivlauncher-and-discord-bot)
+* [Settings](https://github.com/goaaats/FFXIVQuickLauncher/wiki/Discord-Integration#settings)
   * Add chat channel
   * Set notification channel
 
@@ -12,7 +12,7 @@
 [_Original Source for this guide._](https://thomlom.dev/create-a-discord-bot-under-15-minutes/)
 
 ### Get Discord Bot Token
-If you already have a bot in a server, feel free to skip down to [Linking XIV Launcher and Discord Bot](https://github.com/goaaats/FFXIVQuickLauncher/wiki/How-to-set-up-a-discord-bot#linking-xivlauncher-and-discord-bot).
+If you already have a bot in a server, feel free to skip down to [Linking XIV Launcher and Discord Bot](https://github.com/goaaats/FFXIVQuickLauncher/wiki/Discord-Integration#linking-xivlauncher-and-discord-bot).
 
 1. Login in to the [Discord's developer page](https://discordapp.com/developers/applications/) and click on **New Application**.
 
