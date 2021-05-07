@@ -1,55 +1,55 @@
-# XIVLauncher [![Actions Status](https://img.shields.io/github/workflow/status/goatcorp/FFXIVQuickLauncher/Build%20XIVLauncher)](https://github.com/goaaats/FFXIVQuickLauncher/actions) [![Discord Shield](https://discordapp.com/api/guilds/581875019861328007/widget.png?style=shield)](https://discord.gg/3NMcUV5) [![Crowdin](https://badges.crowdin.net/ffxivquicklauncher/localized.svg)](https://crowdin.com/project/ffxivquicklauncher) [![GitHub all releases](https://img.shields.io/github/downloads/goatcorp/FFXIVQuickLauncher/total)](https://github.com/goatcorp/FFXIVQuickLauncher/releases/latest) [![GitHub release (latest by date)](https://img.shields.io/github/v/release/goatcorp/FFXIVQuickLauncher)](https://github.com/goatcorp/FFXIVQuickLauncher/releases/latest) <a href="https://github.com/goatcorp/FFXIVQuickLauncher/releases"><img src="https://github.com/goatcorp/FFXIVQuickLauncher/raw/master/XIVLauncher/Resources/logo.png" alt="XL logo" width="100" align="right"/></a>
+# XIVLauncher [![Статус действий](https://img.shields.io/github/workflow/status/goatcorp/FFXIVQuickLauncher/Build%20XIVLauncher)](https://github.com/goaaats/FFXIVQuickLauncher/actions) [![Щит Discord](https://discordapp.com/api/guilds/581875019861328007/widget.png?style=shield)](https://discord.gg/3NMcUV5) [![Crowdin](https://badges.crowdin.net/ffxivquicklauncher/localized.svg)](https://crowdin.com/project/ffxivquicklauncher) [![GitHub все релизы](https://img.shields.io/github/downloads/goatcorp/FFXIVQuickLauncher/total)](https://github.com/goatcorp/FFXIVQuickLauncher/releases/latest) [![GitHub релиз (последний по дате)](https://img.shields.io/github/v/release/goatcorp/FFXIVQuickLauncher)](https://github.com/goatcorp/FFXIVQuickLauncher/releases/latest) <a href="https://github.com/goatcorp/FFXIVQuickLauncher/releases"><img src="https://github.com/goatcorp/FFXIVQuickLauncher/raw/master/XIVLauncher/Resources/logo.png" alt="Логотип XL" width="100" align="right"/></a>
 
-XIVLauncher (abbreviated as XL) is a faster launcher for Final Fantasy XIV, with various available addons and enhancements to the game!
+XIV Launcher (сокращенно XL) - это более быстрый лаунчер для Final Fantasy XIV с различными доступными дополнениями и улучшениями для игры!
 
 <p align="center">
   <a href="https://github.com/goatcorp/FFXIVQuickLauncher/releases">
-    <img src="https://i.imgur.com/jxqlaAY.png" alt="drawing" width="500"/>
+    <img src="https://i.imgur.com/jxqlaAY.png" alt="рисование" width="500"/>
   </a>
 </p>
 
-## Why?
+## Почему?
 
-The original FFXIV launcher is slow, tedious, kinda ugly and cannot save your password. This project aims to fix that and add some QoL features to the game that were not there before, such as:
+Оригинальный лаунчер FFXIV медленный, скучный, довольно некрасивый и не может сохранять Ваш пароль. Этот проект направлен на то, чтобы исправить это и добавить в игру некоторые функции QoL, которых раньше не было, такие как:
 
-* Auto-login
-* Fast patching
-* Discord Rich Presence
-* Fast in-game market board price checks
-* Chat filtering
-* Chat bridge to Discord
-* Discord notifications for duties, retainer sales, etc.
+* Автоматическая авторизация
+* Быстрое исправление
+* Большой онлайн в Discord
+* Быстрая проверка цен на игровом рынке
+* Фильтрация чата
+* Связь с чатом Discord
+* Уведомления в Discord об обязанностях, гонорарах и т.д.
 
-Check the settings page and use the /xlhelp command in-game to see available commands.
+Проверьте страницу настроек и используйте внутриигровую команду /xlhelp, чтобы просмотреть доступные команды.
 
-## How to install
+## Инструкция по установке
 
-[Download the latest "Setup.exe" from the releases](https://github.com/goatcorp/FFXIVQuickLauncher/releases/latest) page and run it. XIVLauncher will start and will be installed to your start menu. To uninstall, you can use the Windows Programs & Apps menu or right click XIVLauncher in your start menu.
+[Скачайте последнюю версию "Setup.exe" со страницы релизов](https://github.com/goatcorp/FFXIVQuickLauncher/releases/latest) и запустите его. XIVLauncher запустится и будет установлен в меню "Пуск". Для удаления Вы можете воспользоваться меню "Программы и компоненты Windows" или щелкнуть правой кнопкой мыши по XIVLauncher в меню "Пуск".
 
-⚠ <b>Attention!</b> If you receive errors during the installation or if the launcher doesn't work correctly, make sure to <b>check your antivirus</b> first and disable it for XIVLauncher. Many commercial antivirus programs detect XIVLauncher as a false positive. You can check for yourself on VirusTotal. If you need any help with this, please [check our FAQ](https://goatcorp.github.io/faq/xl_troubleshooting#q-how-do-i-whitelist-xivlauncher-and-dalamud-so-my-antivirus-leaves-them-alone) or join our Discord channel.
+⚠ <b>Внимание!</b> Если вы получаете ошибки во время установки или если программа запуска работает неправильно, сначала <b>проверьте свой антивирус</b> и отключите его для XIVLauncher. Многие коммерческие антивирусные программы обнаруживают XIVLauncher, вызывая ложное срабатывание. Вы можете проверить это сами на VirusTotal. Если Вам нужна помощь с этим, пожалуйста, [ознакомьтесь с нашим FAQ](https://goatcorp.github.io/faq/xl_troubleshooting#q-how-do-i-whitelist-xivlauncher-and-dalamud-so-my-antivirus-leaves-them-alone) или присоединитесь к нашему Discord-каналу.
 
-## Plugin API
+## Плагин API
 
-XIVLauncher lets you use many community-created plugins that improve your game. Please check [this site](https://goatcorp.github.io/DalamudPlugins/plugins) for a list of them. <br>To make your own in-game plugins for XIVLauncher, check out the [API documentation](https://goatcorp.github.io/Dalamud/api/index.html) and the [sample plugin](https://github.com/goatcorp/SamplePlugin).
+XIVLauncher позволяет использовать множество плагинов, созданных сообществом, которые улучшают вашу игру. Пожалуйста, перейдите на [этот сайт](https://goatcorp.github.io/DalamudPlugins/plugins) для получения списка этих плагинов. <br>Чтобы создать свои собственные внутриигровые плагины для XIVLauncher, ознакомьтесь с [документацией по API](https://goatcorp.github.io/Dalamud/api/index.html) и [образцом плагина](https://github.com/goatcorp/SamplePlugin).
 
-If you want to contribute to the plugin API itself, you can check it out [here](https://github.com/goatcorp/Dalamud).<br>Special thanks to Mino for his hooking base!
+Если вы хотите внести свой вклад в сам плагин API, вы можете проверить его [здесь](https://github.com/goatcorp/Dalamud).<br>Особая благодарность Mino за его базу подключений!
 
-### Isn't this cheating?
+### Разве это не мошенничество?
 
-We don't think so - our official guideline for plugins on this launcher is this:<br>
+Мы так не думаем - наше официальное руководство по плагинам в этом лаунчере таково:<br>
 
-Make sure that your plugin does not directly interact with the game servers in a way that is... <br>a) *outside of specification*, as in allowing the player to do things or submit data to the server that would not be possible by normal means or by a normal player on PC or PS4. <br>b) *automatic*, as in polling data or making requests without direct interaction from the user which could create unwanted load on the server or give away that XIVLauncher is being used.
+Убедитесь, что ваш плагин не взаимодействует напрямую с игровыми серверами таким образом, чтобы... <br>а) *вне спецификации*, например, позволяя игроку делать что-то или отправлять данные на сервер, что это было бы невозможно обычными средствами или обычным игроком на ПК или PS4. <br>б) *автоматически*, например, при опросе данных или выполнении запросов без прямого взаимодействия с пользователем, что может создать нежелательную нагрузку на сервер или выдать информацию об использовании XIVLauncher.
 
-We feel like that this offers developers the __freedom to improve the game's functionality__ in ways that SE can't, while officially disallowing plugins that can give __unfair advantages over players on other platforms__.
+Мы считаем, что это дает разработчикам __свободу в улучшении функциональности игры__ способами, непозволительными для SE, в то же время, официально запрещая плагины, которые могут дать __несправедливые преимущества перед игроками на других платформах__.
 
-## Any questions?
+## Есть вопросы?
 
-[Please check out the FAQ](https://goatcorp.github.io/faq/), you may find what you need there.<br>You can also join our discord at [https://discord.gg/3NMcUV5](https://discord.gg/3NMcUV5) and ask our incredibly forthcoming moderator team.
+[Пожалуйста, ознакомьтесь с FAQ](https://goatcorp.github.io/faq/), Вы можете найти там то, что Вам нужно.<br>Вы также можете присоединиться к нашему Discord: [https://discord.gg/3NMcUV5](https://discord.gg/3NMcUV5) и спросить нашу невероятно приветливую команду модераторов.
 
 <br>
 <br>
 
-## Disclaimer
-As with all of my stuff, this is technically not in line with Square Enix TOS - I've tried to make it as undetectable as possible and no one, as far as I know, has gotten into trouble for using this - but it always could be a possibility.
+## Оговорка
+Как и все мои материалы, технически это не соответствует требованиям Square Enix TOS - я старался сделать его как можно более незаметным, и, насколько мне известно, никто не попадал в неприятности из-за его использования, но это всегда может быть возможно.
 
-##### Final Fantasy XIV © 2010-2021 SQUARE ENIX CO., LTD. All Rights Reserved. We are not affiliated with SQUARE ENIX CO., LTD. in any way.
+##### Final Fantasy XIV © 2010-2021 SQUARE ENIX CO., LTD. Все права защищены. Мы не связаны со SQUARE ENIX CO., LTD. никоим образом.
