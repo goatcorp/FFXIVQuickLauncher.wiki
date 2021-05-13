@@ -24,13 +24,13 @@ FF14の公式ランチャーは動作が遅かったり使いにくかったり�
 
 ## インストール方法
 
-[リリースページから最新の"Setup.exe"をダウンロード](https://github.com/goatcorp/FFXIVQuickLauncher/releases/latest)し、実行します。 XIVLauncherが起動し、スタートメニューにインストールされます。 アンインストールするには、Windowsのアプリと機能を利用するかスタートメニュー内のXIVLauncherを右クリックします。
+[リリースページから最新の「Setup.exe」をダウンロード](https://github.com/goatcorp/FFXIVQuickLauncher/releases/latest)し、実行します。 XIVLauncherが起動し、スタートメニューにインストールされます。 アンインストールするには、Windowsのアプリと機能を利用するかスタートメニュー内のXIVLauncherを右クリックします。
 
-⚠ <b>注意！</b> インストール中にエラーが発生したり、ランチャーが正常に動作しない場合はまず<b>セキュリティソフトを確認し</b>、XIVLauncherを例外に追加する等ウイルス対策を無効化してください。 多くのセキュリティソフトは、XIVLauncherを誤検知します。 XIVLauncherの安全性については (外部サイト) VirusTotalで確認することができます。 ヘルプが必要な場合は、 [FAQ](https://goatcorp.github.io/faq/xl_troubleshooting#q-how-do-i-whitelist-xivlauncher-and-dalamud-so-my-antivirus-leaves-them-alone) を確認するか、Discordチャンネルに参加してください。
+⚠ <b>注意！</b> インストール中にエラーが発生したり、ランチャーが正常に動作しない場合はまず<b>セキュリティソフトを確認し</b>、XIVLauncherを例外に追加する等ウイルス対策を無効化してください。 多くのセキュリティソフトは、XIVLauncherを誤検知します。 XIVLauncherの安全性については (外部サイト) VirusTotalで確認することができます。 ヘルプが必要な場合は、 [FAQ](https://goatcorp.github.io/faq/xl_troubleshooting#q-how-do-i-whitelist-xivlauncher-and-dalamud-so-my-antivirus-leaves-them-alone) を確認するか、Discordチャンネルに入ってください。
 
 ## プラグイン API
 
-XIVLauncherを利用することで、コミュニティによって作成された様々な機能改善プラグインを利用することができます。 [このサイト](https://goatcorp.github.io/DalamudPlugins/plugins) のリストを確認してください。 <br>XIVLancherのゲーム内プラグインを作成したい場合は[APIドキュメント](https://goatcorp.github.io/Dalamud/api/index.html)や[サンプルプラグイン](https://github.com/goatcorp/SamplePlugin)を確認してみてください。
+XIVLauncherを利用することで、コミュニティによって作成された様々な機能改善プラグインを利用することができます。 [このサイト](https://goatcorp.github.io/DalamudPlugins/plugins) のリストを確認してください。 <br>XIVLauncherのゲーム内プラグインを作成したい場合は[APIドキュメント](https://goatcorp.github.io/Dalamud/api/index.html)や[サンプルプラグイン](https://github.com/goatcorp/SamplePlugin)を確認してみてください。
 
 もしプラグインAPIそのものに貢献したい場合は、[ここ](https://github.com/goatcorp/Dalamud)を確認してください。<br>フックの基礎を作ってくれたMinoに心から感謝します。
 
