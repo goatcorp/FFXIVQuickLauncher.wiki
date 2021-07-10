@@ -1,1 +1,1 @@
-Please see the new FAQ for information on this: [https://goatcorp.github.io/faq](https://goatcorp.github.io/faq)
+Please see the new FAQ for information on this: [https://goatcorp.github.io/faq](https://goatcorp.github.io/faq/mobile_otp)
