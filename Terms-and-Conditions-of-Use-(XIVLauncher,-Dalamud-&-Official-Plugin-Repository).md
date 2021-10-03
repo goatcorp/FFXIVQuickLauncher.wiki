@@ -23,7 +23,7 @@ Upon termination, your right to use the Service will immediately cease.
 All provisions of the Terms which by their nature should survive termination shall survive termination, including, without limitation, ownership provisions, warranty disclaimers, indemnity and limitations of liability.
 
 ## Uploading content to our site
-Whenever you make use of a feature that allows you to upload content to our site, or to make contact with other users of our site, you must comply with the content standards set out in our Acceptable Use Policy.
+Whenever you make use of a feature that allows you to upload content to our site, or to make contact with other users of our site, you must comply with the content standards set out in our [Acceptable Use Policy](https://github.com/goatcorp/FFXIVQuickLauncher/wiki/Acceptable-Use-Policy-(Dalamud-&-Official-Plugin-Repository)).
 
 You warrant that any such contribution complies with those standards, and you will be liable to us and indemnify us for any breach of that warranty. This means you will be responsible for any loss or damage we suffer as a result of your breach of warranty.
 
@@ -31,7 +31,7 @@ Any content you upload to our site will be considered non-confidential and non-p
 
 We also have the right to disclose your identity to any third party who is claiming that any content posted or uploaded by you to our site constitutes a violation of their intellectual property rights, or of their right to privacy.
 
-We have the right to remove any posting you make on our site if, in our opinion, your post does not comply with the content standards set out in our Acceptable Use Policy.
+We have the right to remove any posting you make on our site if, in our opinion, your post does not comply with the content standards set out in our [Acceptable Use Policy](https://github.com/goatcorp/FFXIVQuickLauncher/wiki/Acceptable-Use-Policy-(Dalamud-&-Official-Plugin-Repository)).
 
 You are solely responsible for securing and backing up your content.
 
