@@ -1,4 +1,3 @@
-# Acceptable Use Policy (Dalamud & Official Plugin Repository)
 ## Introduction
 Together with our website terms and conditions of use, this Policy governs how you may use our service (the Service), which is provided by us free of charge.
 
