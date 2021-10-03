@@ -1,5 +1,5 @@
 ## Introduction
-Together with our website terms and conditions of use, this Policy governs how you may use our service (the Service), which is provided by us free of charge.
+Together with our terms and conditions of use, this Policy governs how you may use our service (the Service), which is provided by us free of charge.
 
 References in this Policy to the Service includes the following websites and all associated repositories and web pages:
 
