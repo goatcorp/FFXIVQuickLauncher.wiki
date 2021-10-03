@@ -30,7 +30,7 @@ means the person accessing or using the Service or its Content.
 We reserve the right, at our sole discretion, to change, modify, add or remove portions of this Policy, at any time. It is your responsibility to check this Policy periodically for changes. Your continued use of the Service following the posting of changes will mean that you accept and agree to the changes.
 
 ## Acceptable Use of the Service
-the Service is for your personal and non-exclusive use only. As long as you comply with this Policy and the Terms of Use XIVLauncher grants you a personal, non-exclusive, non-transferable, limited privilege to enter and use the Service.
+the Service is for your personal and non-exclusive use only. As long as you comply with this Policy and the [Terms of Use](https://github.com/goatcorp/FFXIVQuickLauncher/wiki/Terms-and-Conditions-of-Use-(XIVLauncher,-Dalamud-&-Official-Plugin-Repository)) XIVLauncher grants you a personal, non-exclusive, non-transferable, limited privilege to enter and use the Service.
 
 the Service is primarily to be used for for the following:
 
