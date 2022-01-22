@@ -62,4 +62,4 @@ XIVLauncherを利用することで、コミュニティによって作成され
 ## 免責事項
 XIVLauncherはSquare Enix 利用規約に一致していません。 私たちは誰もが安全に使用できるように最善を尽くしており、私たちの知る限りXIVLauncherを使用して問題になった人はいませんが、その可能性があることをご承知おきください。<br>詳細については、 [FAQ](https://goatcorp.github.io/faq/xl_troubleshooting#q-are-xivlauncher-dalamud-and-dalamud-plugins-safe-to-use) をご覧ください。
 
-##### Final Fantasy XIV © 2010-2021 SQUARE ENIX CO., LTD. All Rights Reserved. We are not affiliated with SQUARE ENIX CO., LTD. in any way.
+##### FINAL FANTASY is a registered trademark of Square Enix Holdings Co., Ltd. FINAL FANTASY XIV © 2010-2022 SQUARE ENIX CO., LTD. All Rights Reserved. We are not affiliated with SQUARE ENIX CO., LTD. in any way.
